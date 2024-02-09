@@ -33,8 +33,8 @@ N/A
 **Summary of discussion:** Frameworks to be used for the project were brainstormed, compared and discussed. 
 
 **Decisions Made:** 
-* React.js for front-end.
-* Node.js for back-end.
+* React for front-end.
+* NodeJS for back-end.
 * MongoDB for database.
 
 **Action items assigned:**
