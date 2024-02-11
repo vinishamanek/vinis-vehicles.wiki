@@ -1,6 +1,6 @@
 ## Sprint 2
 
-### Goal:
+### Goals:
 
 ### Duration: 
 
