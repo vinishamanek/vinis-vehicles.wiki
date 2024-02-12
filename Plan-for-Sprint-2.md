@@ -1,5 +1,5 @@
 ## Sprint 2
-**Due: March 11th**
+**Duration: February 13th - March 11th**
 
 ### Goals:
 **Design and create UI for the following pages:**
@@ -22,9 +22,20 @@
 
 
 ### Additional Tasks
-
 * Code Review
 * Documentation
 * Bug fixes
 * Testing
+
+### Dependencies 
+* UI design completed before backend logic implementation
+* Unit tests completed before integration testing
+* Feedback collected after any integration
+
+### Timeline
+* Feb 12th - Feb 20th: UI design completion
+* Feb 20th - Feb 29th: Backend logic implementation and testing
+* March 1st - March 4th: Integration testing
+* March 4th - March 11th: Reviewing and finalizing all components
+
 
