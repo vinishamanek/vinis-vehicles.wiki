@@ -32,10 +32,15 @@
 * Unit tests completed before integration testing
 * Feedback collected after any integration
 
+### Risks
+
+### Priority
+
+### Estimated Time
+
 ### Timeline
 * Feb 12th - Feb 20th: UI design completion
 * Feb 20th - Feb 29th: Backend logic implementation and testing
 * March 1st - March 4th: Integration testing
 * March 4th - March 11th: Reviewing and finalizing all components
-
 
