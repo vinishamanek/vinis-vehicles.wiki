@@ -33,12 +33,17 @@
 * Feedback collected after any integration
 
 ### Risks
+1. UI design complexity: Ensuring design meets user expectations and usability standards may be more complex than previously anticipated and accounted for
+2. Integration challenge: Integration of frontend and backend components may face unexpected challenges that lead to delays.
+3. Scope: Additional feature requests or changes in requirements may impact sprint timeline.
 
 ### Priority
+1. Critical: UI design, backend logic implementation
+2. High: Integration testing, bug fixes
+3. Medium: Code review, documentation
+4. Low: Addition feature requests
 
-### Estimated Time
-
-### Timeline
+### Estimated Time and Timeline
 * Feb 12th - Feb 20th: UI design completion
 * Feb 20th - Feb 29th: Backend logic implementation and testing
 * March 1st - March 4th: Integration testing
