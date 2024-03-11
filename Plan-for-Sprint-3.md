@@ -8,22 +8,18 @@
 > * Check-out process
 
 ### Additional Tasks
-* x
-* x
-* x
-* x
+* Write unit tests for each feature.
+* Create 2 acceptances tests for each feature.
+* Update and maintain the Continuous Integration pipeline in the repository.
+* Document all meetings and all logged hours of all team members throughout the sprint.
+* Plan for Sprint 4.
 
 ### Dependencies 
 * Completion of database updates for rental details
 
-### Risks
-1. Potential delays due to technical challenges
+### Tasks, Priorities and Risks
+[Tasks, Priorities and Risks - Sprint 3.pdf](https://github.com/vinishamanek/SillySquad-soen341projectW2024/files/14560627/Tasks.Priorities.and.Risks.-.Sprint.3.pdf)
 
-### Priority
-1. Critical: 
-2. High: 
-3. Medium: 
-4. Low: 
 
 ### Estimated Time and Timeline
 March 12th - March 15th: Implement Find a Branch feature
