@@ -23,11 +23,28 @@
 
 ### Estimated Time and Timeline
 March 25th - March 30th: Implement ratings and reviews functionality.
+* Implement database modifications to accommodate ratings and reviews for vehicles and the rental agency.
+* Implement backend API endpoints to submit and retrieve ratings and reviews.
+* Develop frontend components for users to submit ratings and reviews for vehicles and the rental agency.
+* Implement error handling for rating and review submissions.
 
 March 30th - April 3rd: Finalize ratings and reviews. Begin implementing Chat Bot for filtering.
+* Gather requirements and design specifications for the Chat Bot feature. 
+* Research and select appropriate tools or libraries for implementing the Chat Bot.
+* Develop the Chat Bot components and functionality. 
+* Integrate the Chat Bot with existing frontend and backend systems.
 
 April 3rd - April 6th: Continue implementation of Chat Bot, and implement dark mode functionality. 
+* Enhance Chat Bot function with advanced filter options.
+* Design UI components and implement dark mode functionality to provide users with alternative viewing options. 
+* Ensure consistency and accessibility across different themes (light mode and dark mode).
 
 April 6th - April 9th: Finalize implementation of Chat Bot, and implement background music.
+* Test and debug Chat Bot features to address any remaining issues.
+* Integrate background music functionality into the applications to enhance user experience.
+* Conduct testing to ensure seamless playback across different devices and browsers.
 
 April 9th - April 10th: Finalize all features, and finalize all documentation.
+* Conduct final rounds of testing and bug fixing for all implemented features.
+* Ensure consistency across the application for all user interface elements. 
+* Prepare and finalize all documentation to submit
