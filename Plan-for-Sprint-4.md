@@ -1,15 +1,14 @@
-## Sprint 3
+## Sprint 4
 **Duration: March 26th - April 10th**
 
 ### Goals:
 **Implement the following features:**
 > * Ratings and reviews
-> * Check-in process
-> * Check-out process
+> * 
 
 ### Additional Tasks
-* Write unit tests for each feature.
-* Create 2 acceptances tests for each feature.
+* Write unit tests for feature
+* Create 2 acceptances tests for the new feature.
 * Update and maintain the Continuous Integration pipeline in the repository.
 * Document all meetings and all logged hours of all team members throughout the sprint.
 
