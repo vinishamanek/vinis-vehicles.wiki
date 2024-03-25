@@ -18,7 +18,7 @@
 * Need to create fields for ratings and reviews in the Database first.
 
 ### Tasks, Priorities and Risks
-[Tasks, Priorities and Risks - Sprint 3.pdf](https://github.com/vinishamanek/SillySquad-soen341projectW2024/files/14749788/Member.s.Contribution.%2B.Burndown.chart.-.Burndown.4.pdf)
+[Tasks, Priorities and Risks - Sprint 4 - Burndown 4.pdf](https://github.com/vinishamanek/SillySquad-soen341projectW2024/files/14749793/Tasks.Priorities.and.Risks.-.Sprint.4.-.Burndown.4.pdf)
 
 ### Estimated Time and Timeline
 March 25th - March 30th: 
